@@ -1,10 +1,4 @@
-"""
-utils.py - funções compartilhadas pelo painel do Briefing 1 (Frente 4).
-
-Lê a tabela_analitica.csv gerada pelo pipeline.py da Frente 3 e centraliza
-filtros, validações e helpers usados em mais de uma página.
-"""
-
+# [IA] registro 6
 import os
 from typing import Iterable
 
